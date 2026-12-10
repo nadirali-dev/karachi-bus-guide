@@ -1,16 +1,53 @@
-# React + Vite
+# Karachi Bus Guide 🚌
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple website that helps people in Karachi find their bus and see every stop on the route, before they leave home.
 
-Currently, two official plugins are available:
+**Live website:** https://karachi-bus-guide.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Why I made this
 
-## React Compiler
+Karachi's bus route information is spread across many PDFs, maps and old websites, and it is hard to read. This project puts it all in one clean place, so anyone can quickly find which bus to take and where it stops.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## What you can do
 
-## Expanding the ESLint configuration
+- Choose a bus type: People's Bus, Pink Bus (women only), Electric Bus, Green Line, Orange Line or Local Buses
+- Open any route to see its start, end and every stop in order
+- See the fare and daily timing (7:00 AM to 10:00 PM)
+- See which routes are not running right now
+- Search for a bus, route or destination
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Fares
+
+| Service | Fare |
+| --- | --- |
+| People's Bus, Pink Bus, Electric Bus | Rs 80 up to 15 km, Rs 120 above 15 km |
+| Green Line | Rs 55 per ticket |
+| Orange Line | Rs 25 per ticket |
+
+## Built with
+
+HTML, CSS, JavaScript and React (using Vite). Hosted on Vercel.
+
+## Run it on your computer
+
+```
+npm install
+npm run dev
+```
+
+Then open the link shown in the terminal (usually http://localhost:5173).
+
+## Adding or changing a bus
+
+All route data is in one file, `src/Routes.js`. To add a bus, copy an existing entry, change the name and the list of stops, and save.
+
+## Data sources
+
+Sindh Mass Transit Authority, Think Transportation, and public Karachi bus route listings. Local bus routes can change, so please confirm at the bus stop.
+
+## Made by
+
+Nadir Ali,
+Hafiz Ahmed Raza,
+Muhammad Muhammad 
+Front End Web Development midterm project.

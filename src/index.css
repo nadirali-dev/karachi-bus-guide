@@ -1015,3 +1015,10 @@ img {
     animation-duration: 0.01ms !important;
   }
 }
+@media (max-width: 600px) {
+  .hero-image-label {
+    bottom: 8px;
+    left: 12px;
+    right: 12px;
+  }
+}

@@ -95,10 +95,17 @@ const matchingRoutes = query
         </div>
 
         <div className="hero-image">
-          <img
-            src="/images/Peoples_Bus_Service.jpg"
-            alt="People's Bus Service in Karachi"
-          />
+          <picture>
+  <source
+    media="(min-width: 601px)"
+    srcSet="/images/laptop-hero-img.jpg"
+  />
+
+  <img
+    src="/images/karachi-buses.png"
+    alt="Karachi Public Transport Buses"
+  />
+</picture>
           <div className="hero-image-label">
             <span>EXPLORE KARACHI</span>
             <strong>Move around with confidence.</strong>
@@ -401,7 +408,7 @@ export default function App() {
             className="brand"
             onClick={() => setView({ cat: null, route: null })}
           >
-            <span className="brand-icon">K</span>
+            <span className="brand-icon">KBG</span>
             <span>
               <strong>Karachi Bus Guide</strong>
               <small>PUBLIC TRANSPORT DIRECTORY</small>

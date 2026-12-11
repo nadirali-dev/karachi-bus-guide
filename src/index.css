@@ -91,7 +91,7 @@ img {
 }
 
 .brand-icon {
-  width: 45px;
+  width: 65px;
   height: 45px;
   border-radius: 12px;
   background: var(--navy);
@@ -1020,5 +1020,43 @@ img {
     bottom: 8px;
     left: 12px;
     right: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .hero-image-label {
+    bottom: 8px;
+    left: 10px;
+    right: 10px;
+    padding: 9px 13px;
+  }
+
+  .hero-image-label span {
+    font-size: 8px;
+    margin-bottom: 3px;
+  }
+
+  .hero-image-label strong {
+    font-size: 13px;
+  }
+}
+.hero-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 600px) {
+  .brand-icon {
+    width: 65px;
+    min-width: 65px;
+    height: 45px;
+    font-size: 25px;
+    font-weight: 800;
+    flex-shrink: 0;
   }
 }

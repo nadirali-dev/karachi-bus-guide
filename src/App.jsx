@@ -95,17 +95,12 @@ const matchingRoutes = query
         </div>
 
         <div className="hero-image">
-          <picture>
-  <source
-    media="(min-width: 601px)"
-    srcSet="/images/laptop-hero-img.jpg"
-  />
-
+      
   <img
-    src="/images/karachi-buses.png"
+    src="/images/laptop-hero-img.jpg"
     alt="Karachi Public Transport Buses"
   />
-</picture>
+
           <div className="hero-image-label">
             <span>EXPLORE KARACHI</span>
             <strong>Move around with confidence.</strong>
